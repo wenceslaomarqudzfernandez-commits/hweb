@@ -1,6 +1,7 @@
 body {
     font-family: Verdana, Geneva, sans-serif;
     font-size: 100%;
+    margin: 0;
 
     /* degradado de fondo en la parte superior de la página, de http://www.colorzilla.com/gradient-editor/ */
     background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
@@ -40,16 +41,23 @@ a:active {
 /* estilos para la sección de introducción */
 #intro {
     text-align: center;
+    margin-top: 2em;
+    margin-bottom: 1em;
+}
+#intro h1 {
+    margin-bottom: 0;
 }
 #intro h2 {
     font-size: 1.2em;
     text-transform: uppercase;
     letter-spacing: .2em;
     color: #f26521;
+    margin-top: -10px;
 }
 #intro p {
     font-family: Georgia, "Times New Roman", Times, serif;
     font-style: italic;
+    margin: 1em;
 }
 
 /* estilos para la navegación */
@@ -86,6 +94,7 @@ a:active {
     line-height: 1.5em;
     padding: 1em;
     border: double 4px #FFBC53;
+    margin: 1em;
 }
 #products h2 {
     font-size: 1.2em;
@@ -100,6 +109,7 @@ a:active {
     border-top: 1px solid;
     border-left: 3px solid;
     padding-left: 1em;
+    margin-top: 2.5em;
 }
 
 /* estilos para el cuadro de testimonios */
@@ -112,6 +122,7 @@ a:active {
     padding: 1em;
     padding-left: 55px;
     border-radius: 20px;
+    margin: 1em 10%;
 }
 
 #testimonials h2 {
