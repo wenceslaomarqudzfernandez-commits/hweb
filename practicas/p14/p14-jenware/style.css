@@ -4,22 +4,22 @@ body {
     margin: 0;
 
     /* degradado de fondo en la parte superior de la página, de http://www.colorzilla.com/gradient-editor/ */
-    background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
-    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffa853),color-stop(2%,#fdf9bd));
-    background: -webkit-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -o-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -ms-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffa853', endColorstr='#fdf9bd',GradientType=0 );
+    background: -moz-linear-gradient(top, #E29578 0%, #FAF6F0 2%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#E29578),color-stop(2%,#FAF6F0));
+    background: -webkit-linear-gradient(top, #E29578 0%,#FAF6F0 2%);
+    background: -o-linear-gradient(top, #E29578 0%,#FAF6F0 2%);
+    background: -ms-linear-gradient(top, #E29578 0%,#FAF6F0 2%);
+    background: linear-gradient(top, #E29578 0%,#FAF6F0 2%);
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#E29578', endColorstr='#FAF6F0',GradientType=0 );
     background-repeat: repeat-x;
-    background-color: #fdf9bd; /* Navegadores antiguos */
+    background-color: #FAF6F0;
 }
 
 
 /* estilos de enlace */
 a {
     text-decoration: none;
-    border-bottom: 1px dotted;
+    border-bottom: 4px dotted;
     padding-bottom: 0.1em;
 }
 a:link {
@@ -51,8 +51,7 @@ a:active {
     font-size: 1.2em;
     text-transform: uppercase;
     letter-spacing: .2em;
-    color: #f26521;
-    margin-top: -10px;
+    color: #C85A32;
 }
 #intro p {
     font-family: Georgia, "Times New Roman", Times, serif;
@@ -62,7 +61,7 @@ a:active {
 
 /* estilos para la navegación */
 #nav {
-    background-color: #751c54;
+    background-color: #2a4d3e;
 }
 #nav ul {
     list-style:none;
@@ -93,19 +92,19 @@ a:active {
     background-color: #FFF;
     line-height: 1.5em;
     padding: 1em;
-    border: double 4px #FFBC53;
+    border: double 4px #E6CCB2;
     margin: 1em;
 }
 #products h2 {
     font-size: 1.2em;
-    color: #ac267b;
+    color: #2A4D3E;
     text-align: center;
     text-transform: uppercase;
 }
 #products h3 {
     font-size: 1em;
     text-transform: uppercase;
-    color: #F26521;
+    color: #C85A32;
     border-top: 1px solid;
     border-left: 3px solid;
     padding-left: 1em;
@@ -115,10 +114,10 @@ a:active {
 /* estilos para el cuadro de testimonios */
 
 #testimonials {
-    background: #FFBC53 url(images/ex-circle-corner.gif) no-repeat left top;
+    background: #E6CCB2 url(images/ex-circle-corner.gif) no-repeat left top;
     font-size: .875em;
     line-height: 1.5;
-    color: #633;
+    color: #3D2B1F;
     padding: 1em;
     padding-left: 55px;
     border-radius: 20px;
@@ -128,7 +127,7 @@ a:active {
 #testimonials h2 {
     font-size: 1em;
     text-transform: uppercase;
-    color: #F26521;
+    color: #2A4D3E;
     letter-spacing: 3px;
 }
 
@@ -136,7 +135,7 @@ a:active {
 /* estilos varios */
 
 em { 
-    color: #F26521;
+    color: #C85A32;
 }
 
 p#copyright {
